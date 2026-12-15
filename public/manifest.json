@@ -1,0 +1,14 @@
+{
+	"manifest_version": 3,
+	"name": "UI Assistant",
+	"version": "0.1.0",
+	"minimum_chrome_version": "120",
+	"action": { "default_title": "Ouvrir UI Assistant" },
+	"background": { "service_worker": "background.js" },
+	"side_panel": { "default_path": "index.html" },
+	"permissions": ["sidePanel", "scripting", "activeTab"],
+	"incognito": "not_allowed",
+	"content_security_policy": {
+		"extension_pages": "script-src 'self'; object-src 'none'; connect-src 'none'; img-src 'self' data: blob:"
+	}
+}

@@ -1,0 +1,13 @@
+{
+	"compilerOptions": {
+		"strict": true,
+		"module": "ESNext",
+		"target": "ES2022",
+		"moduleResolution": "bundler",
+		"jsx": "react-jsx",
+		"skipLibCheck": true,
+		"types": ["chrome", "dom-chromium-ai", "vite/client"],
+		"noEmit": true
+	},
+	"include": ["src", "tests/*.ts"]
+}
